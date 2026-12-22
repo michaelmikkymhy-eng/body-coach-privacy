@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>身材管理教练 · 评测报告</title>
+  <style>
+    body { margin: 0; background: #f6f7f9; color: #1f2933; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.75; }
+    main { max-width: 760px; margin: 0 auto; padding: 40px 20px; }
+    section { background: #fff; border-radius: 16px; padding: 20px 24px; margin: 16px 0; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+    h1 { font-size: 28px; } h2 { font-size: 18px; margin-top: 0; }
+    ul, ol { margin: 8px 0; padding-left: 22px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>身材管理教练 · 评测报告</h1>
+  <section>
+    <p>评测日期：2026 年 12 月 23 日；插件名称：身材管理教练（body-recomposition-coach）；形态为纯对话标准协议 Skill，无后端 MCP 服务。</p>
+  </section>
+  <section>
+    <h2>评测范围</h2>
+    <ul>
+      <li>首次配置向导：目标、训练基础、训练定制、身体数据、饮食条件、优先级、复盘方式和存储选择。</li>
+      <li>BMR / TDEE：采用 Mifflin-St Jeor 公式；训练频率对应活动系数；缺少基础数据时不估算。</li>
+      <li>营养目标：训练日、休息日热量与蛋白质、脂肪、碳水区间。</li>
+      <li>训练计划：按器械、训练安排偏好、重点部位、时长、时段和受限条件生成初始计划。</li>
+      <li>日常记录：餐食、训练完成状态、动作、组数次数重量、有氧和主观恢复感受。</li>
+      <li>偏好纠正：忌口、部位顺序、口味和预算可覆盖早期默认选项。</li>
+      <li>复盘节奏：每日记录、每周复盘、每两周复盘；单日波动不直接推翻长期目标。</li>
+      <li>存储边界：会话、本地文件、GitHub 仓库、托管数据库；连接器未就绪时标记待配置。</li>
+    </ul>
+  </section>
+  <section>
+    <h2>已知边界</h2>
+    <ul>
+      <li>提供一般饮食和训练辅助，不做疾病诊断、处方、伤病治疗或特殊临床营养方案。</li>
+      <li>食物分量和营养数值为估算时明确标注；缺少包装营养表时不编造精确克数。</li>
+      <li>标准对话界面不提供原生输入框，数值字段以标签空框占位。</li>
+      <li>商店上架前仍需在客户端真机完成首次安装、向导填写和日常记录流程验证。</li>
+    </ul>
+  </section>
+  <section>
+    <h2>示例提示词</h2>
+    <ol>
+      <li>帮我配置身材管理计划。</li>
+      <li>记录早餐：鸡胸肉 100g、米饭 200g。</li>
+      <li>记录今天肩背训练：下拉、划船、推举，记录组数和重量。</li>
+      <li>我不吃猪肉，不要推荐猪肉菜品。</li>
+      <li>本周训练计划怎么安排？</li>
+      <li>今天蛋白质还差多少？</li>
+      <li>晚餐碳水减少一点。</li>
+      <li>查看本周训练完成情况。</li>
+    </ol>
+  </section>
+</main>
+</body>
+</html>
